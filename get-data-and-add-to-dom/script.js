@@ -3,8 +3,6 @@ function typeIcon(response) {
         return response.sprites['generation-ix']['scarlet-violet']?.name_icon;
     }
 
-    console.log(response);
-
     return null;
 }
 
